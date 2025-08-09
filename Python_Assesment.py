@@ -11,7 +11,7 @@ def division(a,b):
         return "Division by zero is not allowed"
 
 while True:
-    s="Menu"
+    
     print("***************Menu***************")
     print("1. Addition")
     print("2. Subtraction")
@@ -22,22 +22,22 @@ while True:
     choice = int(input("Enter your choice : "))
     
     if choice == 1:
-            a = int(input("Enter first number: "))
-            b = int(input("Enter second number: "))
+            a = int(input("Enter first Value: "))
+            b = int(input("Enter second Value: "))
             print("Result:", addition(a, b))
     elif choice == 2:
-            a = int(input("Enter first number: "))
-            b = int(input("Enter second number: "))
+            a = int(input("Enter first Value: "))
+            b = int(input("Enter second Value: "))
             print("Result:", subtraction(a, b))
     elif choice == 3:
-            a = int(input("Enter first number: "))
-            b = int(input("Enter second number: "))
+            a = int(input("Enter first Value: "))
+            b = int(input("Enter second Value: "))
             print("Result:", multiplication(a, b))
     elif choice == 4:
-            a = int(input("Enter first number: "))
-            b = int(input("Enter second number: "))
+            a = int(input("Enter first Value: "))
+            b = int(input("Enter second Value: "))
             print("Result:", division(a, b))
     elif choice == 5:
         print("Thank You .")
     else:
-        print("Invalid choice, please try again.")
+        print("Invalid choice try again")
